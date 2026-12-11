@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/bc/tree/bc-21
+https://github.com/apple-oss-distributions/bc/tree/bc-35
 
 ## Updating Source
 
