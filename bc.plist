@@ -4,22 +4,19 @@
         <key>OpenSourceProject</key>
         <string>bc</string>
         <key>OpenSourceVersion</key>
-        <string>1.06</string>
+        <string>7.0.3</string>
         <key>OpenSourceWebsiteURL</key>
-        <string>http://www.gnu.org/software/bc/</string>
+        <string>https://git.gavinhoward.com/gavin/bc</string>
         <key>OpenSourceURL</key>
-        <string>http://ftp.gnu.org/gnu/bc/bc-1.06.tar.gz</string>
-        <key>OpenSourceMD5</key>
-        <string>d44b5dddebd8a7a7309aea6c36fda117</string>
+        <string>https://git.gavinhoward.com/gavin/bc/commit/b94f48aa0914cb03928867c248824e3adccf02ef</string>
         <key>OpenSourceImportDate</key>
-        <string>2004-10-24</string>
-        <key>OpenSourceModifications</key>
-        <array>
-        	<string>Force POSIX mode (3695459).</string>
-        	<string>Build fixes.</string>
-        </array>
+        <string>2025-05-14</string>
+	<key>OpenSourceModifications</key>
+	<array>
+		<string>vm.c: re-raise signal errors to propagate correct exit status (128142972)</string>
+	</array>
         <key>OpenSourceLicense</key>
-        <string>GPL</string>
+        <string>BSD</string>
         <key>OpenSourceLicenseFile</key>
         <string>bc.txt</string>
 </dict>
